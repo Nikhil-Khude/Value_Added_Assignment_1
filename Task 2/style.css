@@ -116,13 +116,13 @@ body {
     justify-content: space-between;
     align-items: center;
     padding: 20px;
-    border-bottom: 2px solid #eeeeee;
+    border-bottom: 2px solid hsl(0, 0%, 93%);
 }
 
 /* Dashboard Heading */
 .header h1 {
     font-size: 35px;
-    color: #222044;
+    color: hsl(243, 36%, 20%);
 }
 
 /* User Profile */
@@ -145,4 +145,12 @@ body {
 
 .user h3 {
     font-size: 18px;
+}
+
+
+/* Notification Bell */
+.bell {
+    width: 25px;
+    height: 25px;
+    object-fit: contain;
 }
