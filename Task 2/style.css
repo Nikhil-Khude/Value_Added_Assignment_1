@@ -93,3 +93,56 @@ body {
     background-color: rgb(105, 58, 224);
     border-radius: 12px;
 }
+
+
+/* Main Content */
+body {
+    display: flex;
+}
+
+.sidebar {
+    flex-shrink: 0;
+}
+
+/* Main Section */
+.main {
+    flex: 1;
+    padding: 0 30px;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    border-bottom: 2px solid #eeeeee;
+}
+
+/* Dashboard Heading */
+.header h1 {
+    font-size: 35px;
+    color: #222044;
+}
+
+/* User Profile */
+.user {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.user img {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.user span {
+    font-size: 25px;
+}
+
+.user h3 {
+    font-size: 18px;
+}
