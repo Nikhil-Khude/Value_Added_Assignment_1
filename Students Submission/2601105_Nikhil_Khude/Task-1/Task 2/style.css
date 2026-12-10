@@ -154,3 +154,35 @@ body {
     height: 25px;
     object-fit: contain;
 }
+
+
+/* Welcome Banner */
+.banner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #eeeaff;
+    padding: 30px 40px;
+    border-radius: 18px;
+    margin: 30px 0;
+}
+
+/* Banner Text */
+.banner-text h1 {
+    font-size: 32px;
+    color: #222044;
+    margin-bottom: 15px;
+}
+
+.banner-text p {
+    font-size: 18px;
+    color: #555b7c;
+    line-height: 1.6;
+}
+
+/* Banner Image */
+.banner-image img {
+    width: 300px;
+    height: 180px;
+    object-fit: contain;
+}
